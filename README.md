@@ -1,6 +1,9 @@
 # Olá! 👋 | Hi there! 👋
 
 ## **PT-BR**
+
+#### Meu nome é João Vitor C. Salazar, tenho 19 anos e sou apaixonado por programação e ciber segurança.  
+
 ### 🚀 Sobre Mim
 💻 Estudante de Análise e Desenvolvimento de Sistemas | 🚀 Desenvolvedor Fullstack (preferência em backend 😆)
 
@@ -11,6 +14,10 @@
 
 
 ## **EN**
+
+#### My name is João Vitor C. Salazar, I'm 19 years old and I'm passionate about programming and cyber security.
+
+### 🚀 About Me
 💻 Systems Analysis and Development Student | 🚀 Fullstack Developer (backend preference 😆)
 
 🌱 I'm currently learning in college how to develop a Website using Angular.
