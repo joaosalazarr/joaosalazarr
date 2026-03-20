@@ -1,29 +1,28 @@
 # Olá! 👋 | Hi there! 👋
-
 ## **PT-BR**
 
-#### Meu nome é João Vitor C. Salazar, tenho 19 anos e sou apaixonado por programação e ciber segurança.  
+#### Meu nome é João Vitor C. Salazar e sou apaixonado por programação e cibersegurança.  
 
 ### 🚀 Sobre Mim
-💻 Estudante de Análise e Desenvolvimento de Sistemas | 🚀 Desenvolvedor Fullstack (preferência em backend 😆)
+💻 Estudante de Análise e Desenvolvimento de Sistemas | 🚀 Desenvolvedor Fullstack (com preferência por backend 😆)
 
-🌱 Atualmente eu estou aprendendo na minha faculdade a fazer um Website usando Angular.  
-🌱 Estou aprendendo também a customizar uma distribuição Linux, usando "dotfiles" e configurando coisas como barra de ferramentas, _lockscreens_ entre outras coisas. Estou usando Arch Linux com o Hyprland como Window Manager.
+🌱 Atualmente estou aprendendo na faculdade a desenvolver websites utilizando Angular.  
+🌱 Também estou aprendendo a customizar distribuições Linux, utilizando "dotfiles" e configurando elementos como barras, _lockscreens_ e outros componentes do ambiente. Atualmente utilizo Arch Linux com Hyprland como Window Manager.
 
-💼 Atualmente trabalho na Facens no setor de desenvolvimento da Huawei desenvolvendo programas, sistemas e algoritmos para a otimização de processos, tratamento de dados, _web scraping_ e processamento de informações. Uso as linguagens: Python, HTML, CSS, JavaScript e também ferramentas como Microsoft Excel e VBA!
+💼 Atualmente trabalho na **Octaprice**, atuando no desenvolvimento de soluções de **web scraping**, automação e processamento de dados. Tenho experiência com ferramentas e tecnologias como **Python, Scrapy, HTML, CSS e JavaScript**, além de trabalhar com coleta, tratamento e estruturação de informações para otimização de processos e geração de insights.
 
 
 ## **EN**
 
-#### My name is João Vitor C. Salazar, I'm 19 years old and I'm passionate about programming and cyber security.
+#### My name is João Vitor C. Salazar, and I am passionate about programming and cybersecurity.
 
 ### 🚀 About Me
-💻 Systems Analysis and Development Student | 🚀 Fullstack Developer (backend preference 😆)
+💻 Systems Analysis and Development Student | 🚀 Fullstack Developer (with a backend preference 😆)
 
-🌱 I'm currently learning in college how to develop a Website using Angular.
-🌱 I'm also learning how to customize a "Linux Distro", using "dotfiles" and setting up things like toolbars, lockscreens and others. I'm using Arch Linux with Hyprland as the Window Manager
+🌱 I am currently learning at college how to develop websites using Angular.  
+🌱 I am also learning how to customize Linux distributions, using "dotfiles" and configuring elements such as bars, _lockscreens_, and other desktop environment components. I currently use Arch Linux with Hyprland as my Window Manager.
 
-💼 I'm currently working at Facens in Huawei's development sector developing programs, systems and algorithms for processes optimizations, data treatment, _web scraping_ and data processing. I use the languages: Python, HTML, CSS, JavaScript and also use tools like Microsoft Excel and VBA!
+💼 I currently work at **Octaprice**, developing **web scraping**, automation, and data processing solutions. I have experience with tools and technologies such as **Python, Scrapy, HTML, CSS, and JavaScript**, in addition to working on data collection, treatment, and structuring to optimize processes and generate insights.
 
 ## Informações Gerais | General Information
 
