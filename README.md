@@ -4,12 +4,12 @@
 #### Meu nome é João Vitor C. Salazar e sou apaixonado por programação e cibersegurança.  
 
 ### 🚀 Sobre Mim
-💻 Estudante de Análise e Desenvolvimento de Sistemas | 🚀 Desenvolvedor Fullstack (com preferência por backend 😆)
+💻 Formado em Análise e Desenvolvimento de Sistemas | 🚀 Desenvolvedor Fullstack (com preferência por backend 😆)
 
-🌱 Atualmente estou aprendendo na faculdade a desenvolver websites utilizando Angular.  
+🌱 Recentemente me formei em análise e desenvolvimento de sistemas na faculdade UniFacens!
 🌱 Também estou aprendendo a customizar distribuições Linux, utilizando "dotfiles" e configurando elementos como barras, _lockscreens_ e outros componentes do ambiente. Atualmente utilizo Arch Linux com Hyprland como Window Manager.
 
-💼 Atualmente trabalho na **Octaprice**, atuando no desenvolvimento de soluções de **web scraping**, automação e processamento de dados. Tenho experiência com ferramentas e tecnologias como **Python, Scrapy, HTML, CSS e JavaScript**, além de trabalhar com coleta, tratamento e estruturação de informações para otimização de processos e geração de insights.
+💼 Atualmente trabalho na **Thales Group**, atuando no desenvolvimento de soluções voltadas a **smart cards**. Tenho experiência com tecnologias como **Java, Spring Boot, Python, JavaScript, HTML e CSS**.
 
 
 ## **EN**
@@ -17,12 +17,12 @@
 #### My name is João Vitor C. Salazar, and I am passionate about programming and cybersecurity.
 
 ### 🚀 About Me
-💻 Systems Analysis and Development Student | 🚀 Fullstack Developer (with a backend preference 😆)
+💻 Systems Analysis and Developer | 🚀 Fullstack Developer (with a backend preference 😆)
 
-🌱 I am currently learning at college how to develop websites using Angular.  
+🌱 Recently I graduated in System Analysis and Development at UniFacens university.
 🌱 I am also learning how to customize Linux distributions, using "dotfiles" and configuring elements such as bars, _lockscreens_, and other desktop environment components. I currently use Arch Linux with Hyprland as my Window Manager.
 
-💼 I currently work at **Octaprice**, developing **web scraping**, automation, and data processing solutions. I have experience with tools and technologies such as **Python, Scrapy, HTML, CSS, and JavaScript**, in addition to working on data collection, treatment, and structuring to optimize processes and generate insights.
+💼 I currently work at **Thales Group**, developing solutions focused on **smart card** technologies. I have experience with technologies such as **Java, Spring Boot, Python, JavaScript, HTML, and CSS**.
 
 ## Informações Gerais | General Information
 
@@ -36,20 +36,3 @@
 ### 📊 Estatísticas | 📊 Statistics
 ![João's GitHub stats](https://github-readme-stats.vercel.app/api?username=joaosalazarr&show_icons=true&theme=dracula)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joaosalazarr&layout=compact&theme=dracula)  
-
-
-
-<!--
-**joaosalazarr/joaosalazarr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
